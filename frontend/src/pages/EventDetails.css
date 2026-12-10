@@ -1,0 +1,124 @@
+
+.event-details {
+  min-height: 75vh;
+  padding: 45px 7% 90px;
+  background: #090714;
+  color: #f8f7ff;
+}
+
+.back-button {
+  padding: 12px 18px;
+  border: 1px solid #39304e;
+  border-radius: 10px;
+  background: #171326;
+  color: white;
+  cursor: pointer;
+}
+
+.details-container {
+  max-width: 950px;
+  margin: 45px auto 0;
+  padding: 45px;
+  border: 1px solid #39304e;
+  border-radius: 22px;
+  background: linear-gradient(140deg, #1d1732, #121020);
+}
+
+.details-tag {
+  display: inline-block;
+  padding: 8px 15px;
+  border-radius: 30px;
+  background: #593b83;
+  color: #eadcff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.details-content h1 {
+  margin: 25px 0 12px;
+  font-size: clamp(30px, 5vw, 48px);
+}
+
+.details-description {
+  color: #aaa5bd;
+  line-height: 1.7;
+}
+
+.details-info {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin: 40px 0;
+}
+
+.details-info div {
+  padding: 20px;
+  border: 1px solid #39304e;
+  border-radius: 13px;
+  background: #171326;
+}
+
+.details-info span,
+.details-booking span {
+  display: block;
+  margin-bottom: 10px;
+  color: #aaa5bd;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.details-info strong {
+  font-size: 16px;
+}
+
+.details-booking {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 25px;
+  border-top: 1px solid #39304e;
+}
+
+.details-booking h2 {
+  margin: 0;
+  color: #c4a3ff;
+  font-size: 30px;
+}
+
+.details-booking button {
+  padding: 16px 25px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(120deg, #9b55ed, #5865f2);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.details-booking button:disabled {
+  background: #373242;
+  color: #aaa5bd;
+  cursor: not-allowed;
+}
+
+.details-message {
+  padding: 80px 20px;
+  text-align: center;
+  color: #c4b5fd;
+}
+
+@media (max-width: 600px) {
+  .details-container {
+    padding: 25px 18px;
+  }
+
+  .details-info {
+    grid-template-columns: 1fr;
+  }
+
+  .details-booking {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}

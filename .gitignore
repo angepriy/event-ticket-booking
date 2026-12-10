@@ -38,3 +38,5 @@ application.properties
 
 # Logs
 *.log
+
+src/main.zip
